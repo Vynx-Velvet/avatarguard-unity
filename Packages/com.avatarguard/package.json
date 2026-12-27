@@ -1,0 +1,20 @@
+{
+  "name": "com.avatarguard",
+  "displayName": "AvatarGuard",
+  "version": "1.0.0-beta",
+  "description": "Protect your VRChat avatar's mesh before you upload it. AvatarGuard scrambles the mesh on the server with a per-avatar key; your avatar reconstructs correctly in game, but a ripped copy is unusable. This plugin is a thin courier: it sends the mesh for protection and installs the result. The only thing you give is your email, and you approve every upload by email. Nothing about your machine is collected, and your VRChat password is never involved.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Vynx (AvatarGuard)",
+    "url": "https://avatars.vynx.cc"
+  },
+  "license": "MIT",
+  "documentationUrl": "https://github.com/Vynx-Velvet/avatarguard-unity#readme",
+  "changelogUrl": "https://github.com/Vynx-Velvet/avatarguard-unity/blob/main/CHANGELOG.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vynx-Velvet/avatarguard-unity"
+  },
+  "keywords": ["vrchat", "avatar", "protection", "unity", "vrcsdk"],
+  "dependencies": {}
+}

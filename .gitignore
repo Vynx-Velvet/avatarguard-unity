@@ -1,0 +1,17 @@
+# Unity (consumers import this plugin into their own project; none of this belongs here)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+*.csproj
+*.sln
+*.unityproj
+*.booproj
+.vs/
+.idea/
+.DS_Store
+# The built package is attached to GitHub Releases, not committed
+*.unitypackage
