@@ -3,6 +3,26 @@
 All notable changes to the AvatarGuard Unity plugin are recorded here. This
 project uses [Semantic Versioning](https://semver.org).
 
+## [1.0.0-beta.3] - 2026-12-28
+
+### Added
+- **A warning before protecting for Quest.** If your Unity build platform is
+  Android or iOS, the plugin explains the risks and asks you to accept them
+  first. Cancel, and nothing is sent and none of your monthly avatars is used.
+
+### Removed
+- Code that tried to change how the VRChat SDK strips shaders from Quest builds.
+  The plugin now leaves the SDK's Quest build step alone.
+
+### Known limits
+- Quest is an experimental beta, at your own risk, and has not been confirmed on
+  a headset. VRChat only allows its own shaders on Quest avatars, so it may
+  refuse the upload, show the avatar wrong, delete it or take action on your
+  account. Use a test avatar and keep a backup.
+- A normal Quest version uploaded next to a protected PC avatar is not protected.
+
+PC protection has not changed. You don't need to protect your PC avatars again.
+
 ## [1.0.0-beta.2] - 2026-12-27
 
 ### Fixed

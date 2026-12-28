@@ -17,7 +17,7 @@ server, not on your machine.
 - This repository is the **plugin only**, and it is MIT licensed. The server that
   does the scrambling is a separate, closed service.
 
-> **Beta.** This is `1.0.0-beta.2`, published so creators can test the full flow.
+> **Beta.** This is `1.0.0-beta.3`, published so creators can test the full flow.
 > Please try a protected avatar in a private world before you publish or sell it.
 > See [Known limits](#known-limits).
 
@@ -34,7 +34,7 @@ server, not on your machine.
 ## Install
 
 **Option A: the `.unitypackage` (easiest).**
-Download `AvatarGuard-1.0.0-beta.2.unitypackage` from the
+Download `AvatarGuard-1.0.0-beta.3.unitypackage` from the
 [Releases](https://github.com/Vynx-Velvet/avatarguard-unity/releases) page and
 drag it into your open Unity project (or Assets > Import Package > Custom
 Package). It installs under `Assets/AvatarGuard`.
@@ -99,8 +99,15 @@ This is a beta. Please read these before you rely on it.
   in built avatar bundles, and inside VRChat on PC with mirrors. Shaders vary, so
   try a private world first.
 - **Skinned meshes only.** Props that use a plain Mesh Renderer are left as they are.
-- **PC avatars only for now.** Quest builds have been tested on a PC, never on a
-  headset.
+- **Quest is an experimental beta, at your own risk.** It has been tested on a PC,
+  never confirmed on a headset. VRChat only allows its own shaders on Quest
+  avatars, so it may refuse the upload, delete the avatar or take action on your
+  account. The plugin asks you to accept this before it protects a Quest avatar,
+  because it can use one of your avatars for the month even if VRChat refuses the
+  upload. Use a test avatar, keep a backup, and report bugs on
+  [Discord](https://discord.gg/ZX8GdpEMVb).
+- **A normal Quest version is not protected.** If you upload one next to a
+  protected PC avatar, it can still be copied.
 - Protection needs a quick email approval, so it is not instant. That approval is
   deliberate: it is what stops someone with a stolen session from protecting and
   uploading as you.

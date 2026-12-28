@@ -19,17 +19,25 @@ This repository is the **Unity plugin only**, and it is MIT licensed. It is a
 thin courier: it packages your mesh, sends it to be protected, and installs what
 comes back. The scrambling itself runs on a separate, closed server.
 
-> **Beta (`1.0.0-beta.2`).** Confirmed working inside VRChat on PC, mirrors included.
-> Not yet tested on a Quest headset. Shaders vary, so keep a backup and try a protected avatar in a private world
+> **Beta (`1.0.0-beta.3`).** Confirmed working inside VRChat on PC, mirrors included.
+> Shaders vary, so keep a backup and try a protected avatar in a private world
 > before you publish or sell it.
+
+> **Quest is an experimental beta, at your own risk.** It has not been confirmed on
+> a headset. VRChat only allows its own shaders on Quest avatars, so it may refuse
+> the upload, show the avatar wrong, delete it, or take action on your account. A
+> normal Quest version uploaded next to a protected PC avatar is not protected. Use
+> a test avatar, keep a backup, and report bugs on [Discord](https://discord.gg/ZX8GdpEMVb).
 
 Questions or bugs? Join the [Discord](https://discord.gg/ZX8GdpEMVb).
 
 ## Install
 
-**The `.unitypackage` (easiest).** Download `AvatarGuard-1.0.0-beta.2.unitypackage`
+**The `.unitypackage` (easiest).** Download `AvatarGuard-1.0.0-beta.3.unitypackage`
 from [Releases](https://github.com/Vynx-Velvet/avatarguard-unity/releases) and
 drag it into your open Unity project. It installs under `Assets/AvatarGuard`.
+To update, import the new version over the old one. Don't delete that folder:
+your protected avatars use files inside it.
 
 **Unity Package Manager (git URL).** Window > Package Manager > `+` >
 Add package from git URL:

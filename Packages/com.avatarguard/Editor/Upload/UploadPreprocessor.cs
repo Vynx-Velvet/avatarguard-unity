@@ -88,14 +88,22 @@ namespace AvatarGuard.Editor.Upload
                 return;
             }
 
+            // Ask before anything is sent, so cancelling never uses one of the month's avatars.
+            // The target is read once: what the user agrees to is what gets protected.
+            BuildTarget target = EditorUserBuildSettings.activeBuildTarget;
+            if (!ConfirmMobileRisk(target))
+            {
+                Debug.Log("[AvatarGuard] Cancelled. Nothing was sent and none of your monthly avatars was used.");
+                return;
+            }
+
             // Begin -> approval -> protect pipeline.
             Debug.Log("[AvatarGuard] Requesting upload authorization...");
             var begin = await UploadService.Begin(api, vrcUserId, blueprintId, meshHash);
             Debug.Log("[AvatarGuard] Awaiting email approval for authz " + begin.authzId + ". Check your inbox.");
             string uploadToken = await UploadService.WaitForApproval(api, begin.authzId, 5, 600);
             Debug.Log("[AvatarGuard] Approved. Protecting...");
-            // Android/Quest builds need the vertex shader under a VRChat/Mobile whitelisted name.
-            string platform = EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android ? "quest" : null;
+            string platform = target == BuildTarget.Android ? "quest" : null;
             var response = await UploadService.Protect(api, meshBytes, begin.authzId, uploadToken, vrcUserId, blueprintId, platform);
             Debug.Log("[AvatarGuard] Platform: " + (response.platform ?? "pc") + ", vertex shader name: " + (string.IsNullOrEmpty(response.vertexShaderName) ? response.shaderName : response.vertexShaderName));
             Debug.Log("[AvatarGuard] Protection pipeline ran. Installing artifacts...");
@@ -110,6 +118,29 @@ namespace AvatarGuard.Editor.Upload
                         ResponseInstaller.LastShaderPaths);
 
             Debug.Log("[AvatarGuard] Done. Upload via your SDK now.");
+        }
+
+        /// <summary>
+        /// Quest, Android and iOS builds are experimental. Returns true for PC builds,
+        /// or when the user accepts the risk. Batch mode has nobody to ask, so it declines.
+        /// </summary>
+        private static bool ConfirmMobileRisk(BuildTarget target)
+        {
+            if (target != BuildTarget.Android && target != BuildTarget.iOS) return true;
+            if (Application.isBatchMode)
+            {
+                Debug.LogError("[AvatarGuard] Mobile protection is experimental and must be accepted in the Unity window. Switch the build platform to Windows to protect for PC.");
+                return false;
+            }
+            return EditorUtility.DisplayDialog(
+                "Quest protection is experimental",
+                "Your build platform is set to " + (target == BuildTarget.iOS ? "iOS" : "Android (Quest)") + ".\n\n" +
+                "This is an early beta, at your own risk. It has not been confirmed on a headset.\n\n" +
+                "VRChat only allows its own shaders on mobile avatars. It may refuse the upload, show the avatar wrong, delete it, or take action on your account.\n\n" +
+                "Continuing can use one of your avatars for this month, even if VRChat refuses the upload.\n\n" +
+                "Use a test avatar and keep a backup. To protect a PC avatar, cancel and switch the platform to Windows in File > Build Settings.",
+                "I accept the risk",
+                "Cancel");
         }
 
         private static AnimatorController FindFxController(GameObject root)
