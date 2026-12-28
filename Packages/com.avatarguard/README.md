@@ -61,10 +61,11 @@ That is it. One email to sign in, and one approval email per avatar you protect.
 
 ## Pricing
 
-Your first avatar is free, forever. The free avatar is counted **per VRChat
-account**, not per email, so extra email accounts do not get you extra free
+You can protect one avatar a month for free. Protecting the same avatar again in
+the same month does not count twice. Usage is counted against your email and your
+VRChat account together, so extra email accounts do not get you extra free
 protections. Sign-up uses a normal personal email; disposable and
-anonymous-relay addresses are not accepted. Paid plans protect more avatars, see
+anonymous-relay addresses are not accepted. Paid plans protect more avatars each month, see
 [avatars.vynx.cc/#pricing](https://avatars.vynx.cc/#pricing).
 
 ## What AvatarGuard collects
