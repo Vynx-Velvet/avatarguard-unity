@@ -19,7 +19,8 @@ project uses [Semantic Versioning](https://semver.org).
 - A hidden mark in each protected avatar, so a captured copy can be traced.
 
 ### Known limits
-- Not yet tested inside VRChat or on a Quest headset. Keep a backup.
+- Confirmed working inside VRChat on PC, mirrors included. Not yet tested on a
+  Quest headset. Keep a backup.
 
 ## [1.0.0-beta] - 2026-12-26
 

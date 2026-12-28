@@ -96,7 +96,8 @@ This is a beta. Please read these before you rely on it.
 - **Keep a backup and check the look.** AvatarGuard keeps your own materials and
   shaders and adds the unscrambling to a copy of them. If it can't do that for a
   shader, it says so in the Console. It has been validated in the Unity Editor and
-  in built avatar bundles, not yet inside VRChat, so try a private world first.
+  in built avatar bundles, and inside VRChat on PC with mirrors. Shaders vary, so
+  try a private world first.
 - **Skinned meshes only.** Props that use a plain Mesh Renderer are left as they are.
 - **PC avatars only for now.** Quest builds have been tested on a PC, never on a
   headset.

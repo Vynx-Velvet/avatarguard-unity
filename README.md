@@ -19,8 +19,11 @@ This repository is the **Unity plugin only**, and it is MIT licensed. It is a
 thin courier: it packages your mesh, sends it to be protected, and installs what
 comes back. The scrambling itself runs on a separate, closed server.
 
-> **Beta (`1.0.0-beta.2`).** Published so creators can test the full flow. Not yet tested
-> inside VRChat itself: keep a backup and try a protected avatar in a private world before you publish or sell it.
+> **Beta (`1.0.0-beta.2`).** Confirmed working inside VRChat on PC, mirrors included.
+> Not yet tested on a Quest headset. Shaders vary, so keep a backup and try a protected avatar in a private world
+> before you publish or sell it.
+
+Questions or bugs? Join the [Discord](https://discord.gg/ZX8GdpEMVb).
 
 ## Install
 
