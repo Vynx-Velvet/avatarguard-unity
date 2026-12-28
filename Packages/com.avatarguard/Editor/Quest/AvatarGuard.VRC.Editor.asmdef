@@ -1,0 +1,27 @@
+{
+    "name": "AvatarGuard.VRC.Editor",
+    "rootNamespace": "AvatarGuard.Editor.Vrc",
+    "references": [
+        "AvatarGuard.Runtime",
+        "VRC.SDKBase.Editor.BuildPipeline"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "AG_HAS_VRCSDK"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.vrchat.base",
+            "expression": "3.0.0",
+            "define": "AG_HAS_VRCSDK"
+        }
+    ],
+    "noEngineReferences": false
+}
